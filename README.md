@@ -4,9 +4,9 @@
 
 <div align="left">
 
-  ${\textsf{\color{#ab5d22}sunset}}$   ${\textsf{\color{#782d1d}or}}$   ${\textsf{\color{#241b36}accardi}}$⠀    ${\textsf{\color{#FFFFFF}Any}}$ ${\textsf{\color{#242442}/}}$ ${\textsf{\color{#ab5d22}prnn}}$⠀      
-${\textsf{\color{#782d1d}I’m gonna eat ya}}$    
-                           ${\textsf{\color{#FFFFFF} you’re my desire}}$
+  ${\textsf{\color{#ab5d22}sunset}}$   ${\textsf{\color{#782d1d}or}}$   ${\textsf{\color{#03038a}accardi}}$⠀    ${\textsf{\color{#FFFFFF}Any}}$ ${\textsf{\color{#242442}/}}$ ${\textsf{\color{#ab5d22}prnn}}$⠀      
+${\textsf{\color{#782d1d}i have the thing you love}}$    
+                           ${\textsf{\color{#FFFFFF}but the fear in me way too much}}$
 
   ![](https://komarev.com/ghpvc/?username=splitsets-p&style=flat-square&color=ab5d22&&label=cuties𓐇ׁ՞)
 
