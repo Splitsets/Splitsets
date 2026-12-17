@@ -4,14 +4,14 @@
 
 <div align="left">
 
-  ${\textsf{\color{#34113b}sunset}}$   ${\textsf{\color{#413761}or}}$   ${\textsf{\color{#241b36}accardi}}$⠀    ${\textsf{\color{#FFFFFF}Any}}$ ${\textsf{\color{#241b36}/}}$ ${\textsf{\color{#311b36}prnn}}$⠀      
-${\textsf{\color{#413761}I’m gonna eat ya}}$    
+  ${\textsf{\color{#ab5d22}sunset}}$   ${\textsf{\color{#782d1d}or}}$   ${\textsf{\color{#241b36}accardi}}$⠀    ${\textsf{\color{#FFFFFF}Any}}$ ${\textsf{\color{#242442}/}}$ ${\textsf{\color{#ab5d22}prnn}}$⠀      
+${\textsf{\color{#782d1d}I’m gonna eat ya}}$    
                            ${\textsf{\color{#FFFFFF} you’re my desire}}$
 
-  ![](https://komarev.com/ghpvc/?username=sunetshour-p&style=flat-square&color=34113b&&label=cuties𓐇ׁ՞)
+  ![](https://komarev.com/ghpvc/?username=splitsets-p&style=flat-square&color=ab5d22&&label=cuties𓐇ׁ՞)
 
 
-⑅ ݂݂ ✿｡⠀𓈒ֵ۫Not as active on pt . ilmfs<3ᣟ݂
+𓏼人݂ᣟ𓏼ᩙ Sp/so748  ๑𖡻 ✿𓈒݂݂၇𓈒ֺּ♡˚ ilmfs  𓏼̶̥̥ᥤ ⑅ ⚞𓏪̣̣ω ೃ ᪲ ຼ ⑅✿゙  ꪆ𓂂۫๑𓏼人݂ᣟ𓏼ᩙ ˚ ೃ ᪲
 
 
 </div>
